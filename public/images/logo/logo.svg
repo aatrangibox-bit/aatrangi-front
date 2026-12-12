@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Aatrangi</title>
+  <desc id="logoDesc">$0@ wordmark with colorful spark</desc>
+  <defs>
+    <style>
+      .hi { font-family: "Noto Sans Devanagari", "Noto Serif Devanagari", serif; font-weight: 700; font-size: 78px; fill: #5B214E; }
+      .en { font-family: "Plus Jakarta Sans", Poppins, Inter, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 6px; fill: #5B214E; }
+      .tg { font-family: "Plus Jakarta Sans", Poppins, Inter, sans-serif; font-weight: 600; font-size: 11px; letter-spacing: 2.4px; fill: #5B214E; }
+    </style>
+  </defs>
+  <g transform="translate(58,8)">
+    <path d="M18 22c8-14 22-10 26 2 2 6-2 12-8 14-8 3-16-4-18-16z" fill="#FF6B5A"/>
+    <path d="M48 8c12-8 22 4 16 16-3 6-10 8-16 6-8-3-10-14 0-22z" fill="#F6C445"/>
+    <path d="M68 22c10-6 20 4 16 16-2 7-10 10-16 7-8-4-8-16 0-23z" fill="#35A66F"/>
+    <circle cx="46" cy="4" r="3" fill="#5B214E"/>
+  </g>
+  <text class="hi" x="210" y="108" text-anchor="middle">$0@</text>
+  <line x1="48" y1="138" x2="118" y2="138" stroke="#F6C445" stroke-width="2.5" stroke-linecap="round"/>
+  <text class="en" x="210" y="148" text-anchor="middle">AATRANGI</text>
+  <line x1="302" y1="138" x2="372" y2="138" stroke="#F6C445" stroke-width="2.5" stroke-linecap="round"/>
+  <text class="tg" x="210" y="178" text-anchor="middle">STAY WEIRD. STAY AATRANGI.</text>
+</svg>

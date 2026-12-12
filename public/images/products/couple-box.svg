@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="couple-box">
+  <rect width="800" height="800" fill="#F3D6D0"/>
+  <circle cx="90" cy="80" r="8" fill="#F6C445" opacity="0.7"/>
+  <circle cx="720" cy="120" r="5" fill="#FF6B5A" opacity="0.8"/>
+  <circle cx="740" cy="700" r="7" fill="#35A66F" opacity="0.6"/>
+  <path d="M70 720l8-18 8 18-16-6z" fill="#F6C445" opacity="0.8"/>
+  
+  <rect x="180" y="260" width="440" height="300" rx="28" fill="#5B214E"/>
+  <rect x="180" y="260" width="440" height="90" rx="28" fill="#FF6B5A"/>
+  <path d="M340 360c0-40 40-40 60 0 20-40 60-40 60 0 0 46-60 80-60 80s-60-34-60-80z" fill="#FF6B5A"/>
+  <rect x="230" y="430" width="100" height="70" rx="12" fill="#F6C445"/>
+  <rect x="470" y="430" width="100" height="70" rx="12" fill="#35A66F"/>
+  <text x="400" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="800" fill="#5B214E">US</text>
+
+</svg>

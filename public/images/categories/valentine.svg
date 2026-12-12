@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="valentine">
+  <rect width="640" height="420" fill="#F6D4CE"/>
+  <circle cx="80" cy="60" r="70" fill="#FF6B5A" opacity="0.18"/>
+  <circle cx="580" cy="360" r="90" fill="#FF6B5A" opacity="0.14"/>
+  <circle cx="540" cy="70" r="6" fill="#F6C445"/>
+  <path d="M40 380l6-14 6 14-12-5z" fill="#F6C445"/>
+  <circle cx="320" cy="210" r="70" fill="#FF6B5A"/>
+</svg>
