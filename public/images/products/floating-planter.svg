@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="floating-planter">
+  <rect width="800" height="800" fill="#DCE8DE"/>
+  <circle cx="90" cy="80" r="8" fill="#F6C445" opacity="0.7"/>
+  <circle cx="720" cy="120" r="5" fill="#FF6B5A" opacity="0.8"/>
+  <circle cx="740" cy="700" r="7" fill="#35A66F" opacity="0.6"/>
+  <path d="M70 720l8-18 8 18-16-6z" fill="#F6C445" opacity="0.8"/>
+  
+  <ellipse cx="400" cy="250" rx="70" ry="18" fill="#5B214E" opacity="0.25"/>
+  <path d="M340 250c20-90 100-90 120 0" fill="#35A66F"/>
+  <path d="M360 230c10-50 70-50 80 0" fill="#2D8A5A"/>
+  <ellipse cx="400" cy="250" rx="56" ry="16" fill="#5B214E"/>
+  <rect x="360" y="250" width="80" height="70" rx="10" fill="#FF6B5A"/>
+  <circle cx="400" cy="400" r="28" fill="#211D1F"/>
+  <rect x="392" y="280" width="16" height="100" fill="#5B214E"/>
+  <ellipse cx="400" cy="560" rx="90" ry="16" fill="#5B214E" opacity="0.15"/>
+
+</svg>

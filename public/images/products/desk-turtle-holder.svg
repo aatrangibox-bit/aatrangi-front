@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="slow-desk-turtle">
+  <rect width="800" height="800" fill="#F6EDE0"/>
+  <circle cx="90" cy="80" r="8" fill="#F6C445" opacity="0.7"/>
+  <circle cx="740" cy="700" r="7" fill="#35A66F" opacity="0.6"/>
+  <ellipse cx="400" cy="475" rx="220" ry="155" fill="#5B214E"/>
+  <ellipse cx="400" cy="450" rx="150" ry="100" fill="#F6C445"/>
+  <ellipse cx="400" cy="450" rx="92" ry="58" fill="#FFF9F0"/>
+  <ellipse cx="240" cy="525" rx="50" ry="30" fill="#FF6B5A"/>
+  <ellipse cx="560" cy="525" rx="50" ry="30" fill="#FF6B5A"/>
+  <ellipse cx="310" cy="590" rx="40" ry="22" fill="#FF6B5A"/>
+  <ellipse cx="490" cy="590" rx="40" ry="22" fill="#FF6B5A"/>
+  <ellipse cx="228" cy="392" rx="60" ry="44" fill="#5B214E"/>
+  <circle cx="206" cy="380" r="8" fill="#F6C445"/>
+  <path d="M182 406c12 12 28 14 42 4" fill="none" stroke="#F6C445" stroke-width="6" stroke-linecap="round"/>
+  <rect x="372" y="300" width="16" height="100" rx="5" fill="#FFF9F0"/>
+  <rect x="396" y="278" width="16" height="122" rx="5" fill="#35A66F"/>
+  <rect x="348" y="322" width="16" height="78" rx="5" fill="#FF6B5A"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="incense-cones">
+  <rect width="800" height="800" fill="#F6EDE0"/>
+  <circle cx="740" cy="700" r="7" fill="#FF6B5A" opacity="0.6"/>
+  <ellipse cx="400" cy="560" rx="180" ry="36" fill="#5B214E" opacity="0.18"/>
+  <path d="M250 520 L320 300 L390 520z" fill="#5B214E"/>
+  <path d="M370 540 L450 280 L530 540z" fill="#FF6B5A"/>
+  <path d="M430 530 L500 340 L570 530z" fill="#3D1534"/>
+  <circle cx="320" cy="288" r="8" fill="#F6C445"/>
+  <circle cx="450" cy="268" r="8" fill="#F6C445"/>
+  <circle cx="500" cy="328" r="7" fill="#F6C445"/>
+  <path d="M320 270c-16-26 6-40 18-26" fill="none" stroke="#5B214E" stroke-width="3" opacity="0.4"/>
+</svg>

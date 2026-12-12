@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="office-organizer">
+  <rect width="800" height="800" fill="#EFE6D6"/>
+  <rect x="150" y="340" width="500" height="220" rx="20" fill="#5B214E"/>
+  <ellipse cx="400" cy="360" rx="130" ry="90" fill="#FF6B5A"/>
+  <ellipse cx="400" cy="350" rx="88" ry="58" fill="#F6C445"/>
+  <rect x="372" y="230" width="16" height="110" rx="4" fill="#FFF9F0"/>
+  <rect x="396" y="210" width="16" height="130" rx="4" fill="#35A66F"/>
+  <rect x="348" y="250" width="16" height="90" rx="4" fill="#F6C445"/>
+</svg>

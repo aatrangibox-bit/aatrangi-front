@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="bamboo-less incense">
+  <rect width="800" height="800" fill="#F3E2C8"/>
+  <circle cx="90" cy="80" r="8" fill="#35A66F" opacity="0.5"/>
+  <circle cx="720" cy="120" r="5" fill="#F6C445" opacity="0.8"/>
+  <rect x="280" y="420" width="240" height="190" rx="22" fill="#FFF9F0" stroke="#5B214E" stroke-width="8"/>
+  <rect x="300" y="442" width="200" height="22" fill="#35A66F"/>
+  <rect x="356" y="180" width="14" height="250" rx="7" fill="#5B214E"/>
+  <rect x="386" y="160" width="14" height="270" rx="7" fill="#3D1534"/>
+  <rect x="416" y="190" width="14" height="240" rx="7" fill="#5B214E"/>
+  <ellipse cx="363" cy="172" rx="10" ry="14" fill="#F6C445"/>
+  <ellipse cx="393" cy="152" rx="10" ry="14" fill="#FF6B5A"/>
+  <ellipse cx="423" cy="182" rx="10" ry="14" fill="#F6C445"/>
+  <path d="M363 150c-20-32 2-50 18-36" fill="none" stroke="#5B214E" stroke-width="3" opacity="0.45"/>
+</svg>

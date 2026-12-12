@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="coffee-mug">
+  <rect width="800" height="800" fill="#F3E2C8"/>
+  <circle cx="90" cy="80" r="8" fill="#F6C445" opacity="0.7"/>
+  <circle cx="720" cy="120" r="5" fill="#FF6B5A" opacity="0.8"/>
+  <circle cx="740" cy="700" r="7" fill="#35A66F" opacity="0.6"/>
+  <path d="M70 720l8-18 8 18-16-6z" fill="#F6C445" opacity="0.8"/>
+  
+  <rect x="230" y="240" width="280" height="300" rx="40" fill="#FFF9F0"/>
+  <rect x="230" y="240" width="280" height="80" rx="40" fill="#5B214E"/>
+  <path d="M510 320c70 0 70 160 0 160" fill="none" stroke="#5B214E" stroke-width="36" stroke-linecap="round"/>
+  <circle cx="370" cy="400" r="46" fill="#FF6B5A"/>
+  <path d="M350 400c8-20 32-20 40 0" fill="none" stroke="#FFF9F0" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="370" cy="250" rx="80" ry="14" fill="#D9C8A8" opacity="0.5"/>
+  <text x="370" y="560" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="700" fill="#5B214E">NO BORING</text>
+
+</svg>

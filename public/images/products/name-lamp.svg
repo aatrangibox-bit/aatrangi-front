@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="name-lamp">
+  <rect width="800" height="800" fill="#E8DEEE"/>
+  <circle cx="90" cy="80" r="8" fill="#F6C445" opacity="0.7"/>
+  <circle cx="720" cy="120" r="5" fill="#FF6B5A" opacity="0.8"/>
+  <circle cx="740" cy="700" r="7" fill="#35A66F" opacity="0.6"/>
+  <path d="M70 720l8-18 8 18-16-6z" fill="#F6C445" opacity="0.8"/>
+  
+  <rect x="170" y="240" width="460" height="280" rx="20" fill="#2A1840"/>
+  <text x="400" y="400" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="64" font-weight="800" fill="#FF6B5A">AARAV</text>
+  <rect x="300" y="520" width="200" height="28" rx="8" fill="#5B214E"/>
+  <rect x="340" y="548" width="120" height="40" rx="8" fill="#211D1F"/>
+  <circle cx="220" cy="280" r="6" fill="#F6C445"/>
+  <circle cx="580" cy="280" r="6" fill="#F6C445"/>
+
+</svg>

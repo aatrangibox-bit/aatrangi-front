@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="galaxy-projector">
+  <rect width="800" height="800" fill="#1A1024"/>
+  <circle cx="90" cy="80" r="8" fill="#F6C445" opacity="0.7"/>
+  <circle cx="720" cy="120" r="5" fill="#FF6B5A" opacity="0.8"/>
+  <circle cx="740" cy="700" r="7" fill="#35A66F" opacity="0.6"/>
+  <path d="M70 720l8-18 8 18-16-6z" fill="#F6C445" opacity="0.8"/>
+  
+  <circle cx="400" cy="430" r="210" fill="#2A1840"/>
+  <circle cx="400" cy="430" r="160" fill="#3D2158"/>
+  <ellipse cx="400" cy="430" rx="230" ry="46" fill="none" stroke="#FF6B5A" stroke-width="10" transform="rotate(-18 400 430)"/>
+  <ellipse cx="400" cy="430" rx="230" ry="46" fill="none" stroke="#F6C445" stroke-width="4" opacity="0.7" transform="rotate(-18 400 430)"/>
+  <circle cx="400" cy="430" r="72" fill="#F6C445"/>
+  <circle cx="380" cy="412" r="18" fill="#FFF9F0" opacity="0.35"/>
+  <circle cx="250" cy="250" r="4" fill="#FFF9F0"/>
+  <circle cx="560" cy="280" r="3" fill="#F6C445"/>
+  <circle cx="300" cy="560" r="3" fill="#FF6B5A"/>
+  <circle cx="540" cy="580" r="2.5" fill="#FFF9F0"/>
+  <rect x="370" y="560" width="60" height="70" rx="10" fill="#5B214E"/>
+  <rect x="355" y="628" width="90" height="16" rx="8" fill="#3D2158"/>
+
+</svg>
